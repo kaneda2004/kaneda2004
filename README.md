@@ -1,18 +1,19 @@
-# Matt Kaneda
+# Matthew K.
 
-Full-stack software engineer building AI automation, product systems, and applied research.
+Full-stack software engineer building web applications, AI automation, and applied research systems.
 
-Website: [mkultra.pro](https://mkultra.pro)
+I also run [mkultra.pro](https://mkultra.pro), where I focus on software development and AI-powered business automation.
 
 ## Selected projects
 
-- [Mutare-for-Obsidian](https://github.com/kaneda2004/Mutare-for-Obsidian): Obsidian plugin for autonomous LLM-powered note editing.
+- [Mutare-for-Obsidian](https://github.com/kaneda2004/Mutare-for-Obsidian): Obsidian plugin for LLM-assisted note editing with structured edit application.
+- [TurboMarket](https://github.com/kaneda2004/TurboMarket): prototype for an AI-assisted email campaign builder with a guided composition workflow.
 - [thermodynamic-illumination-public](https://github.com/kaneda2004/thermodynamic-illumination-public): public release package for a research paper and reproducibility artifacts.
-- [optimizedmind-ttc](https://github.com/kaneda2004/optimizedmind-ttc): experimental framework for improving LLM responses with test-time compute strategies.
+- [optimizedmind-ttc](https://github.com/kaneda2004/optimizedmind-ttc): experimental test-time compute prototype for multi-pass response generation and evaluation.
 
 ## Open source contributions
 
-Merged contributions upstream in:
+Merged upstream contributions in:
 
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui/pull/5179)
 - [CosmicLaca/ComfyUI_Primere_Nodes](https://github.com/CosmicLaca/ComfyUI_Primere_Nodes/pull/14)
@@ -20,6 +21,7 @@ Merged contributions upstream in:
 
 ## Focus
 
-- Full-stack web applications
+- Full-stack product development
 - AI workflow automation
-- Applied ML and experimentation
+- Applied ML experimentation
+- Client-facing software systems
